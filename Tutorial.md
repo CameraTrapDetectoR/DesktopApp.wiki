@@ -111,4 +111,4 @@ If you decide to plot your bounding boxes, you can adjust the line thickness of 
 If you decide to plot your bounding boxes, you can adjust the line color of the bounding boxes using this argument. The drop-down argument provides various color options.  
   
 ### Run the model  
-Once you have assigned all arguments, you are ready to run the model by clicking the **Run model** button. Do not close the app before your model run is complete. Depending on your internet connection and how many images you run through the model, this may take a long time. 
+Once you have assigned all arguments, you are ready to run the model by clicking the **Run model** button. Do not close the app before your model run is complete. While the model is running, you will see a pop-up window with details on accessing your output directory. Once the model is finished, this pop-up will disappear. Depending on your internet connection and how many images you run through the model, this may take a long time. 
