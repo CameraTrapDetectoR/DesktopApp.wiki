@@ -1,6 +1,6 @@
 ## Get Started  
 
-Download the app folder by clicking on the zip file (insert link here). Save it somewhere it cannot easily be edited or deleted.
+Download the [app folder](https://drive.google.com/file/d/1cCUviFaIIS5Hxmkq7FnY7TS90SPYeOiF/view?usp=sharing). Save it somewhere it cannot easily be edited or deleted.
 
 1. Extract the folder. Methods may vary, but probably involve the following steps:
 
