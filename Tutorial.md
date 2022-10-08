@@ -33,6 +33,10 @@ This drop-down menu allows you to select which model you would like to run. Came
 #### recursive 
   
 This **TRUE** / **FALSE** drop-down menu tells the program if it should search for images within all folders inside your selected data_dir. If you have images stored in different folders you wish to send to the model, select **TRUE**.  
+
+#### redownload
+
+This **TRUE** / **FALSE** drop-down menu tells the application whether or not to download the latest model weights stored online. It is advisable to occasionally update your model this way in order to obtain the best-performing model. You may need to be disconnected from VPN in order to download new model weights.
   
 #### file_extensions
   
