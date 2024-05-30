@@ -1,6 +1,6 @@
 ## Get Started  
 
-Download the [app folder](https://drive.google.com/file/d/1cCUviFaIIS5Hxmkq7FnY7TS90SPYeOiF/view?usp=sharing). Save it somewhere it cannot easily be edited or deleted.
+Download the [app folder](https://drive.google.com/file/d/1QAOhiICwbT_PY_Vzl59FlA2oWBBmpS53/view?usp=sharing). Save it somewhere it cannot easily be edited or deleted.
 
 1. Extract the folder. Methods may vary, but probably involve the following steps:
 
